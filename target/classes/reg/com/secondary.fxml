@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20.0"
+      xmlns="http://javafx.com/javafx/8.0.171"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="reg.com.SecondaryController"
+      style="-fx-background-color: #f0f4f8;">
+
+    <padding>
+        <Insets top="40.0" right="40.0" bottom="40.0" left="40.0"/>
+    </padding>
+
+    <!-- Success header -->
+    <Label text="Registration Successful!"
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #27ae60;"/>
+
+    <Label text="The following user has been registered:"
+           style="-fx-font-size: 13px; -fx-text-fill: #7f8c8d;"/>
+
+    <!-- Summary grid -->
+    <GridPane hgap="20.0" vgap="12.0"
+              style="-fx-background-color: white; -fx-background-radius: 8; -fx-padding: 20;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 2);">
+        <columnConstraints>
+            <ColumnConstraints minWidth="130.0" prefWidth="140.0"/>
+            <ColumnConstraints minWidth="200.0" prefWidth="240.0"/>
+        </columnConstraints>
+
+        <Label text="First Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"
+               style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <Label fx:id="firstNameLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"
+               style="-fx-font-size: 14px; -fx-text-fill: #2c3e50;"/>
+
+        <Label text="Last Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"
+               style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <Label fx:id="lastNameLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"
+               style="-fx-font-size: 14px; -fx-text-fill: #2c3e50;"/>
+
+        <Label text="Email:" GridPane.rowIndex="2" GridPane.columnIndex="0"
+               style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <Label fx:id="emailLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"
+               style="-fx-font-size: 14px; -fx-text-fill: #2c3e50;"/>
+
+        <Label text="Date of Birth:" GridPane.rowIndex="3" GridPane.columnIndex="0"
+               style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <Label fx:id="dobLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"
+               style="-fx-font-size: 14px; -fx-text-fill: #2c3e50;"/>
+
+        <Label text="Zip Code:" GridPane.rowIndex="4" GridPane.columnIndex="0"
+               style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <Label fx:id="zipLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"
+               style="-fx-font-size: 14px; -fx-text-fill: #2c3e50;"/>
+    </GridPane>
+
+    <!-- Back button -->
+    <Button text="Register Another User" onAction="#handleBack"
+            style="-fx-background-color: #7f8c8d; -fx-text-fill: white; -fx-font-size: 13px;
+                   -fx-padding: 8 20; -fx-background-radius: 5; -fx-cursor: hand;"/>
+
+</VBox>
